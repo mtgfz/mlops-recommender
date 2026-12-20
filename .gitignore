@@ -1,0 +1,38 @@
+# Data (managed by DVC) - ignore contents, keep folders
+data/raw/*
+!data/raw/ml-1m/
+data/raw/ml-1m/*
+!data/raw/.gitkeep
+data/processed/*.csv
+!data/processed/.gitkeep
+
+# Do NOT ignore DVC pointers / metadata
+!*.dvc
+!data/**/.dvc
+!data/**/.gitignore
+
+# DVC temp files
+.dvc/tmp/
+.dvc/cache/
+
+# Models (managed by DVC / MLflow)
+models/*.pkl
+models/*.onnx
+
+# MLflow local stores
+mlflow.db
+mlruns/
+
+# Environments
+.env
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+mlflow.db-*
+.pytest_cache/
+mlartifacts/
