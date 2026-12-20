@@ -44,6 +44,8 @@ View the `recommender-baseline` experiment at http://127.0.0.1:5000. The ingesti
 
 The pipeline keeps one rating per user and movie, divides ratings by five and reserves the newest 20% for evaluation. Predictions use the movie's mean training rating, with 0.5 for unseen titles. RMSE is measured on the normalized scale.
 
+Expected results for MovieLens 1M are 800,168 training rows, 200,041 test rows and an RMSE of 0.19388. See [the verification report](docs/tp2_verification.md) for the pipeline graph and metrics.
+
 ## Layout
 
 See `ml_canvas.yaml` for the ML Canvas, `dvc.yaml` for the pipeline, `configs/config.yaml` for parameters.
