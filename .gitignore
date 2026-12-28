@@ -28,3 +28,5 @@ __pycache__/
 mlflow.db-*
 .pytest_cache/
 mlartifacts/
+
+feature_repo/data/
