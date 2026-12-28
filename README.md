@@ -49,3 +49,14 @@ Expected results for MovieLens 1M are 800,168 training rows, 200,041 test rows a
 ## Layout
 
 See `ml_canvas.yaml` for the ML Canvas, `dvc.yaml` for the pipeline, `configs/config.yaml` for parameters.
+
+## TP3: data validation and feature store
+
+`dvc repro` validates the data and builds the features. Then, from the repository root:
+
+    cd feature_repo
+    feast apply
+    feast materialize-incremental (Get-Date).ToUniversalTime().ToString("yyyy-MM-ddTHH:mm:ss")
+    cd ..
+    python tests/test_feast.py
+    python src/serving/online_demo.py
